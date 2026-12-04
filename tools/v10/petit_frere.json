@@ -1,0 +1,98 @@
+{
+ "timeline": [
+  [
+   0,
+   2.388,
+   "f_hook",
+   {
+    "z0": 1.2,
+    "z1": 1.0,
+    "x0": 540,
+    "y0": 1000,
+    "dur": 1.4
+   }
+  ],
+  [
+   2.388,
+   5.551,
+   "f_spray",
+   {
+    "z0": 1.0,
+    "z1": 1.15,
+    "x1": 640,
+    "y1": 980
+   }
+  ],
+  [
+   5.551,
+   7.082,
+   "f_mere",
+   {
+    "z0": 1.15,
+    "z1": 1.0
+   }
+  ],
+  [
+   7.082,
+   8.205,
+   "f_bottle",
+   {
+    "z0": 1.0,
+    "z1": 1.2,
+    "x1": 460,
+    "y1": 1000
+   }
+  ],
+  [
+   8.205,
+   11.2,
+   "f_dog",
+   {
+    "z0": 1.18,
+    "z1": 1.02,
+    "x0": 600
+   }
+  ]
+ ],
+ "segs": [
+  [
+   0.1,
+   2.258,
+   "POV : ton petit frère a trouvé ton parfum."
+  ],
+  [
+   2.428,
+   5.421,
+   "Quatorze pschitts. Sur lui, sur le canapé, sur le chien."
+  ],
+  [
+   5.591,
+   6.952,
+   "Pourquoi le chien sent la vanille ?!"
+  ],
+  [
+   7.122,
+   8.075,
+   "Vanilla Exotica."
+  ],
+  [
+   8.245,
+   10.795,
+   "Le chien a trois rendez-vous cette semaine. Toi, zéro."
+  ]
+ ],
+ "cfg": {
+  "lui": 1.03,
+  "cana": 1.48,
+  "chien": 2.22,
+  "zero": 1.7,
+  "talk": [
+   [
+    5.590748299319728,
+    6.902176870748299,
+    "mom"
+   ]
+  ]
+ },
+ "total": 11.2
+}

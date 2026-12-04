@@ -1,0 +1,94 @@
+{
+ "k_z1": {
+  "dur": 2.4517913832199545,
+  "txt": "POV : apocalypse zombie, jour 1."
+ },
+ "k_z2": {
+  "dur": 1.4405895691609978,
+  "txt": "Les zombies te repèrent à l'odeur."
+ },
+ "k_z3": {
+  "dur": 1.5129931972789115,
+  "txt": "Toi, t'as mis Imagination."
+ },
+ "k_z4": {
+  "dur": 2.062403628117914,
+  "txt": "Ils te courent après... mais pas pour te manger."
+ },
+ "k_z5": {
+  "dur": 2.369614512471655,
+  "txt": "Maintenant t'as une horde. Et ils veulent tous le lien."
+ },
+ "k_u1": {
+  "dur": 2.609251700680272,
+  "txt": "POV : t'es chauffeur VTC, et t'as mis Amber K."
+ },
+ "k_u2": {
+  "dur": 1.1407936507936507,
+  "txt": "Elle habite à cinq minutes."
+ },
+ "k_u3": {
+  "dur": 1.3934467120181406,
+  "txt": "Ça fait deux heures qu'on tourne."
+ },
+ "k_f1": {
+  "dur": 2.208253968253968,
+  "txt": "POV : ton petit frère a trouvé ton parfum."
+ },
+ "k_f2": {
+  "dur": 3.0424943310657597,
+  "txt": "Quatorze pschitts. Sur lui, sur le canapé, sur le chien."
+ },
+ "k_f3": {
+  "dur": 1.0026757369614512,
+  "txt": "Vanilla Exotica."
+ },
+ "k_f4": {
+  "dur": 2.6005215419501133,
+  "txt": "Le chien a trois rendez-vous cette semaine. Toi, zéro."
+ },
+ "k_b1": {
+  "dur": 2.234875283446712,
+  "txt": "POV : premier repas chez les parents de ta copine."
+ },
+ "k_b2": {
+  "dur": 0.7874149659863946,
+  "txt": "Instant Crush."
+ },
+ "k_b3": {
+  "dur": 0.9943537414965986,
+  "txt": "Le mariage est en juin."
+ },
+ "a_u1": {
+  "dur": 1.9391609977324262,
+  "txt": "Oh, ça sent trop bon ici !"
+ },
+ "a_u2": {
+  "dur": 1.3017460317460317,
+  "txt": "Vous pouvez faire encore un tour ?"
+ },
+ "a_u3": {
+  "dur": 2.0826984126984125,
+  "txt": "Je vous mets cinq étoiles... mais je descends pas."
+ },
+ "a_f1": {
+  "dur": 1.4114285714285715,
+  "txt": "Pourquoi le chien sent la vanille ?!"
+ },
+ "a_b1": {
+  "dur": 2.432517006802721,
+  "txt": "Mmh ! Il sent trop bon, lui ! C'est quoi ?"
+ },
+ "a_b2": {
+  "dur": 1.2330385487528344,
+  "txt": "Ma fille... épouse-le."
+ },
+ "m_z": {
+  "dur": 1.9282993197278913,
+  "txt": "Frère... c'est quoi ton parfum ?"
+ },
+ "c_b": {
+  "dur": 2.3239455782312923,
+  "txt": "Maman ! Ça fait deux semaines !"
+ }
+}

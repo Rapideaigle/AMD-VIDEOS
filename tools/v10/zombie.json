@@ -1,0 +1,101 @@
+{
+ "timeline": [
+  [
+   0,
+   4.192,
+   "z_hook",
+   {
+    "z0": 1.2,
+    "z1": 1.0,
+    "x0": 540,
+    "y0": 1000,
+    "dur": 1.4
+   }
+  ],
+  [
+   4.192,
+   5.825,
+   "z_spray",
+   {
+    "z0": 1.0,
+    "z1": 1.15,
+    "x1": 640,
+    "y1": 980
+   }
+  ],
+  [
+   5.825,
+   8.008,
+   "z_run",
+   {
+    "z0": 1.15,
+    "z1": 1.0
+   }
+  ],
+  [
+   8.008,
+   10.056,
+   "z_ask",
+   {
+    "z0": 1.0,
+    "z1": 1.2,
+    "x1": 460,
+    "y1": 1000
+   }
+  ],
+  [
+   10.056,
+   12.82,
+   "z_horde",
+   {
+    "z0": 1.18,
+    "z1": 1.02,
+    "x0": 600
+   }
+  ]
+ ],
+ "segs": [
+  [
+   0.1,
+   2.502,
+   "POV : apocalypse zombie, jour 1."
+  ],
+  [
+   2.672,
+   4.062,
+   "Les zombies te repèrent à l'odeur."
+  ],
+  [
+   4.232,
+   5.695,
+   "Toi, t'as mis Imagination."
+  ],
+  [
+   5.865,
+   7.878,
+   "Ils te courent après... mais pas pour te manger."
+  ],
+  [
+   8.048,
+   9.926,
+   "Frère... c'est quoi ton parfum ?"
+  ],
+  [
+   10.096,
+   12.416,
+   "Maintenant t'as une horde. Et ils veulent tous le lien."
+  ]
+ ],
+ "cfg": {
+  "nopas": 0.94,
+  "lien": 1.2,
+  "talk": [
+   [
+    8.047777777777778,
+    9.87607709750567,
+    "zomb"
+   ]
+  ]
+ },
+ "total": 12.82
+}
