@@ -1,0 +1,74 @@
+{
+ "k_s1": {
+  "dur": 2.4951927437641723,
+  "txt": "POV : ton pote soft launch sa nouvelle copine."
+ },
+ "k_s2": {
+  "dur": 1.7251473922902494,
+  "txt": "Elle s'appelle... Fragamour."
+ },
+ "k_s3": {
+  "dur": 1.4400226757369614,
+  "txt": "Ouais. Vanilla Powder."
+ },
+ "k_g1": {
+  "dur": 2.520294784580499,
+  "txt": "POV : t'as mis Ultimate Seduction avant la salle."
+ },
+ "k_g2": {
+  "dur": 1.8270068027210884,
+  "txt": "Tout le monde fait la queue... à ta machine."
+ },
+ "k_g3": {
+  "dur": 1.937596371882086,
+  "txt": "Tu soulèves rien. Mais t'as trois numéros."
+ },
+ "k_c1": {
+  "dur": 2.3713378684807256,
+  "txt": "POV : t'as mis Topaz avant d'aller chez le coiffeur."
+ },
+ "k_c2": {
+  "dur": 2.5349659863945577,
+  "txt": "Elle a arrêté de couper. Elle renifle depuis dix minutes."
+ },
+ "k_c3": {
+  "dur": 2.4577551020408164,
+  "txt": "Résultat : un dégradé... d'un seul côté."
+ },
+ "k_t1": {
+  "dur": 3.050997732426304,
+  "txt": "POV : trois heures de TGV, et t'as mis Imagination."
+ },
+ "k_t2": {
+  "dur": 1.3342857142857143,
+  "txt": "Tu réponds : Marseille."
+ },
+ "k_t3": {
+  "dur": 1.1453061224489796,
+  "txt": "Son billet : Paris-Lille."
+ },
+ "m_s": {
+  "dur": 1.3667573696145126,
+  "txt": "Frère, elle a une sœur ?"
+ },
+ "m_g": {
+  "dur": 1.9387755102040816,
+  "txt": "Frère, t'es venu t'entraîner ou te marier ?"
+ },
+ "c_s": {
+  "dur": 0.8402267573696145,
+  "txt": "C'est qui ?!"
+ },
+ "c_t1": {
+  "dur": 1.5941043083900226,
+  "txt": "Pardon... vous descendez où ?"
+ },
+ "c_t2": {
+  "dur": 1.0683219954648526,
+  "txt": "Ah... moi aussi !"
+ },
+ "a_c": {
+  "dur": 2.2481632653061223,
+  "txt": "Attends... mmh... c'est quoi ce parfum ?"
+ }
+}

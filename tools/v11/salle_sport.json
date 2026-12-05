@@ -1,0 +1,80 @@
+{
+ "timeline": [
+  [
+   0,
+   2.7,
+   "g_hook",
+   {
+    "z0": 1.2,
+    "z1": 1.0,
+    "x0": 540,
+    "y0": 1000,
+    "dur": 1.4
+   }
+  ],
+  [
+   2.7,
+   4.947,
+   "g_queue",
+   {
+    "z0": 1.0,
+    "z1": 1.15,
+    "x1": 640,
+    "y1": 980
+   }
+  ],
+  [
+   4.947,
+   7.006,
+   "g_coach",
+   {
+    "z0": 1.15,
+    "z1": 1.0
+   }
+  ],
+  [
+   7.006,
+   9.68,
+   "g_end",
+   {
+    "z0": 1.0,
+    "z1": 1.2,
+    "x1": 460,
+    "y1": 1000
+   }
+  ]
+ ],
+ "segs": [
+  [
+   0.1,
+   2.57,
+   "POV : t'as mis Ultimate Seduction avant la salle."
+  ],
+  [
+   3.04,
+   4.817,
+   "Tout le monde fait la queue... à ta machine."
+  ],
+  [
+   4.987,
+   6.876,
+   "Frère, t'es venu t'entraîner ou te marier ?"
+  ],
+  [
+   7.396,
+   9.284,
+   "Tu soulèves rien. Mais t'as trois numéros."
+  ]
+ ],
+ "cfg": {
+  "num": 1.24,
+  "talk": [
+   [
+    4.987301587301587,
+    6.826077097505669,
+    "mehdi"
+   ]
+  ]
+ },
+ "total": 9.68
+}

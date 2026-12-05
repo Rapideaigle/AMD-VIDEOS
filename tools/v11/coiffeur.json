@@ -1,0 +1,80 @@
+{
+ "timeline": [
+  [
+   0,
+   2.551,
+   "c_hook",
+   {
+    "z0": 1.2,
+    "z1": 1.0,
+    "x0": 540,
+    "y0": 1000,
+    "dur": 1.4
+   }
+  ],
+  [
+   2.551,
+   4.92,
+   "c_sniff",
+   {
+    "z0": 1.0,
+    "z1": 1.15,
+    "x1": 640,
+    "y1": 980
+   }
+  ],
+  [
+   4.92,
+   7.574,
+   "c_stop",
+   {
+    "z0": 1.15,
+    "z1": 1.0
+   }
+  ],
+  [
+   7.574,
+   10.77,
+   "c_end",
+   {
+    "z0": 1.0,
+    "z1": 1.2,
+    "x1": 460,
+    "y1": 1000
+   }
+  ]
+ ],
+ "segs": [
+  [
+   0.1,
+   2.421,
+   "POV : t'as mis Topaz avant d'aller chez le coiffeur."
+  ],
+  [
+   2.591,
+   4.79,
+   "Attends... mmh... c'est quoi ce parfum ?"
+  ],
+  [
+   4.96,
+   7.444,
+   "Elle a arrêté de couper. Elle renifle depuis dix minutes."
+  ],
+  [
+   7.964,
+   10.372,
+   "Résultat : un dégradé... d'un seul côté."
+  ]
+ ],
+ "cfg": {
+  "cote": 1.74,
+  "talk": [
+   [
+    2.591337868480726,
+    4.739501133786849,
+    "mom"
+   ]
+  ]
+ },
+ "total": 10.77
+}
