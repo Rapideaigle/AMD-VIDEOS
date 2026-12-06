@@ -1,0 +1,64 @@
+{
+ "timeline": [
+  [
+   0,
+   2.621,
+   "b_hook",
+   {
+    "z0": 1.2,
+    "z1": 1.0,
+    "x0": 540,
+    "y0": 1000,
+    "dur": 1.4
+   }
+  ],
+  [
+   2.621,
+   6.08,
+   "b_sniff",
+   {
+    "z0": 1.0,
+    "z1": 1.15,
+    "x1": 640,
+    "y1": 980
+   }
+  ],
+  [
+   6.08,
+   9.33,
+   "b_end",
+   {
+    "z0": 1.15,
+    "z1": 1.0
+   }
+  ]
+ ],
+ "segs": [
+  [
+   0.1,
+   2.491,
+   "POV : t'as mis Musc Sucré pour aller à la boulangerie."
+  ],
+  [
+   2.811,
+   5.5,
+   "Monsieur... vous sentez meilleur que mes croissants."
+  ],
+  [
+   6.32,
+   8.232,
+   "Elle t'a embauché... pour rester devant la vitrine."
+  ]
+ ],
+ "cfg": {
+  "vit": 1.19,
+  "talk": [
+   [
+    2.811201814058957,
+    5.450317460317461,
+    "mom"
+   ]
+  ]
+ },
+ "total": 9.33
+}
