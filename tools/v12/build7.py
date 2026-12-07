@@ -4,7 +4,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, '/home/claude/amd-videos/tools/v10'); sys.path.insert(0, '/home/claude/amd-videos/tools/v11')
 import jour7 as J
 import render as R, bise as B, style2 as ST
-sys.path.insert(0, '/home/claude/amd-videos/tools/v4'); import sfx as SX
+sys.path.insert(0, '/home/claude/amd-videos/tools/v4'); import sfx as SX, music as MU
 
 SPECS = {
  'escalator': [('e_hook', ['k_e1'], {}), ('e_ride', [('k_e2', 0.1), ('_', 0.25)], {'r1': ('k_e2', 0.0), 'r2': ('k_e2', 0.85), 'r3': ('k_e2', 1.78)}),
@@ -14,6 +14,8 @@ SPECS = {
 }
 WHO = {'c_e': 'fille', 'a_b': 'mom', 'm_p': 'mehdi'}
 CAMO = {}
+# musique de fond générée (style, graine) : afro, trap, pop, lofi, funk, suspense
+MUSIC = {'escalator': ('funk', 7), 'boulangerie': ('lofi', 3), 'controle': ('suspense', 5)}
 SPRAY = {'e_hook', 'b_hook', 'p_hook'}
 
 name, wd = sys.argv[1], sys.argv[2]
@@ -60,7 +62,6 @@ for c, a in starts.items():
     w = wave.open(f'{wd}/c_{c}.wav'); x = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768.0
     p = int(a * SR); voice[p:p + len(x)] += x
 fx = np.zeros_like(voice)
-SX.place(fx, SX.beat(total), 0)
 SX.place(fx, SX.hit(), 0)
 for i, (s, e, sc, _) in enumerate(tl):
     if i: SX.place(fx, SX.whoosh() * 0.8, max(0, s - 0.12))
@@ -69,7 +70,10 @@ for i, (s, e, sc, _) in enumerate(tl):
 for i, (sc, cl, cf) in enumerate(spec):
     for k in cf: SX.place(fx, SX.pop(1200), tl[i][0] + cfg[k])
 SX.place(fx, SX.ding(), tl[-1][0] + 0.15)
-mix = voice * 1.0 + fx * 0.55
+st, sd = MUSIC.get(name, ('afro', 1))
+mus = np.zeros_like(voice); m0 = MU.track(total, st, sd); mus[:len(m0)] = m0
+mus = MU.duck(mus, voice, 0.4)
+mix = voice * 1.0 + fx * 0.5 + mus * 0.3
 mix = mix[:int(total * SR)]
 mix = np.clip(mix / max(1.0, np.abs(mix).max() / 0.95), -1, 1)
 w = wave.open(f'{wd}/{name}_mix.wav', 'w'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
