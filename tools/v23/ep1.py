@@ -284,7 +284,7 @@ def frame(gt):
 def init():
     import render as R
     E.BG = make_bg(); make_grain()
-    lg = R.logo_pill(); E.LOGO = lg.resize((int(lg.width * 0.8), int(lg.height * 0.8)), Image.LANCZOS)
+    E.LOGO = E.logo_clean()
 
 def render_chunk(args):
     i, f0, f1 = args

@@ -208,12 +208,19 @@ def captions(img, gt):
     img.alpha_composite(sh2, (0, y - 30)); img.alpha_composite(layer, (0, y - 30))
 
 LOGO = None
+def logo_clean(width=300, col=(232, 200, 140)):
+    # logo AMD Parfum seul, sans pastille, recoloré en or champagne pour rester lisible sur fond noir
+    lg = Image.open('/home/claude/amd-videos/tools/assets/logo_rgba.png').convert('RGBA')
+    lg = lg.crop(lg.getbbox())
+    a = lg.getchannel('A')
+    out = Image.new('RGBA', lg.size, col + (0,)); out.putalpha(a)
+    return out.resize((width, int(lg.height * width / lg.width)), Image.LANCZOS)
 def overlay(img, gt, total, chapter):
     d = ImageDraw.Draw(img)
     d.rectangle([0, 0, W, 6], fill=(60, 50, 45))
     d.rectangle([0, 0, int(W * gt / total), 6], fill=GOLD)
     put(img, txt(chapter, SANS_L, 24, IVORY, 5), 60 + txt(chapter, SANS_L, 24, IVORY, 5).width / 2, 105, 0.8)
-    if LOGO: img.alpha_composite(LOGO, (W - LOGO.width - 40, 70))
+    if LOGO: img.alpha_composite(LOGO, (W - LOGO.width - 50, 90))
 
 def label_line(img, x0, y0, x1, y1, text, k, side='left', col=GOLD):
     if k <= 0: return
