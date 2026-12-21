@@ -53,6 +53,7 @@ def put(img, spr, cx, cy, alpha=1.0, scale=1.0):
     if alpha < 0.999:
         a = spr.getchannel('A').point(lambda v: int(v * alpha)); spr = spr.copy(); spr.putalpha(a)
     x, y = int(cx - spr.width / 2), int(cy - spr.height / 2)
+    if x + spr.width <= 0 or y + spr.height <= 0 or x >= W or y >= H: return
     img.alpha_composite(spr, (max(0, x), max(0, y)), (max(0, -x), max(0, -y)))
 
 def reveal(img, spr, cx, cy, t, t0, dur=0.5, dy=40, out=None):
