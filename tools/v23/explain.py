@@ -69,7 +69,7 @@ def glow(r, col=GOLD, strength=1.0):
     n = int(r * 2.4)
     yy, xx = np.mgrid[0:n, 0:n] - n / 2
     d = np.sqrt(xx ** 2 + yy ** 2) / r
-    a = np.clip(np.exp(-d * d * 2.2) * 255 * strength, 0, 255).astype(np.uint8)
+    a = np.clip(np.exp(-d * d * 2.2) * np.clip((1.2 - d) / 0.6, 0, 1) * 255 * strength, 0, 255).astype(np.uint8)
     im = Image.new('RGBA', (n, n), col + (0,)); im.putalpha(Image.fromarray(a))
     _S[k] = im
     return im
