@@ -199,6 +199,8 @@ def captions(img, gt):
         if gt < c[-1][2] + 0.05: ch = c; break
     f = font(SANS_M, 54); sp = f.getlength(' ')
     tot = sum(f.getlength(w[0]) for w in ch) + sp * (len(ch) - 1)
+    if tot > 940:  # ligne trop large : on réduit la police
+        f = font(SANS_M, int(54 * 940 / tot)); sp = f.getlength(' '); tot = sum(f.getlength(w[0]) for w in ch) + sp * (len(ch) - 1)
     x = W / 2 - tot / 2; y = 1455
     layer = Image.new('RGBA', (W, 140), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     for w, a, b in ch:
