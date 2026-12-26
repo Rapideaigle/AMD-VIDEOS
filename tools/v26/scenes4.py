@@ -79,7 +79,9 @@ def qcard(img, cx, cy, rot, flip, txt_, a=1.0, s=1.0):   # carte qui se retourne
     put(img, L.rotate(rot, resample=Image.BICUBIC, expand=True), cx, cy, a)
 
 def check(d, x, y, s, col, w=12): d.line([x - s, y, x - s * .25, y + s * .7, x + s, y - s * .75], fill=col, width=w, joint='curve')
-def big(img, gt, t0, s, y, sz, col=GOLD, p=SERIF_I, amp=.2): put(img, txt(s, p, sz, col), 540, y, ease((gt - t0) / .22), punch(gt, t0, amp))
+def big(img, gt, t0, s, y, sz, col=GOLD, p=SERIF_I, amp=.2):
+    sz = min(sz, int(sz * 940 / font(p, sz).getlength(s))); amp = min(amp, 1030 / font(p, sz).getlength(s) - 1)   # jamais coupé, même pendant le zoom
+    put(img, txt(s, p, sz, col), 540, y, ease((gt - t0) / .22), punch(gt, t0, amp))
 
 # ================= SCÈNES =================
 def s_hook(img, gt):
